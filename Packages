@@ -281,3 +281,21 @@ Description: RootHide build: blocks Shopee deep links and short links from Faceb
 Author: ttlongdl
 Name: ShopeeBlocker (RootHide)
 
+Package: com.ttlongdl.f4ckingshoppingyt
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: ttlongdl
+Installed-Size: 128
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Filename: debs/com.ttlongdl.f4ckingshoppingyt_0.1.0_iphoneos-arm64e.deb
+Size: 15040
+MD5sum: 7130d6c7cc71ead0609d601218e3a15e
+SHA1: ffab484214f51520d0a449aafb8d39024fee277a
+SHA256: 43b1ba7e6f2386ab8d9d6ce68648fce3d755370e46acf2651d0cd6e563936a70
+Section: Tweaks
+Homepage: https://github.com/ttlongdl/F4ckingShoppingYT
+Description: Hide YouTube Shopping overlays without changing Premium or playback.
+Tag: role::enduser
+Author: ttlongdl
+Name: F4ckingShoppingYT
+
